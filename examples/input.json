@@ -1,0 +1,16 @@
+{
+  "class_counts": [
+    {
+      "label": "a",
+      "count": 90
+    },
+    {
+      "label": "b",
+      "count": 10
+    },
+    {
+      "label": "c",
+      "count": 0
+    }
+  ]
+}
